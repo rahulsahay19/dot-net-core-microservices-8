@@ -48,20 +48,6 @@ This course is suitable for anyone who wants to develop their personal and profe
 
 Having a basic understanding of C#, Docker, and Angular would be really helpful!. All you need is an open mind and a willingness to learn. By the end of this course, you will have a deeper understanding of yourself and the world around you, and be equipped with practical tools to help you succeed..
 
-## Course Links:
-
-- [Creating .Net Core Microservices using Clean Architecture](https://www.udemy.com/course/creating-net-core-microservices-using-clean-architecture/?couponCode=2CCD4C46CD20A6C4BAE0)
-  
-- [Building FullStack E-Commerce App using SpringBoot & React](https://www.udemy.com/course/building-fullstack-e-commerce-app-using-springboot-react/?couponCode=3570F02B303375EAF4B1)
-
-- [Building FullStack E-Commerce App using SpringBoot & Angular](https://www.udemy.com/course/building-fullstack-ecommerce-app-using-springboot-angular/?couponCode=6B219FD3BDD2D7EEDAAF)
-
-- [Building FullStack App using .NetCore, Angular & ChatGPT](https://www.udemy.com/course/building-fullstack-app-using-netcore-angular-chatgpt/?couponCode=CFCABDEFE5600A6EB267)
-
-- [Docker & Kubernetes for .Net and Angular Developers](https://www.udemy.com/course/docker-for-net-and-angular-developers/?couponCode=3649D0167235A8D11778)
-
-- [AI Mastery Unleashed: ChatGPT and Beyond](https://www.udemy.com/course/ai-mastery-unleashed-chatgpt-and-beyond/?couponCode=321CE2D0B80CB60D9F32)
-
 ## Blog
 
 - [Medium](https://rahulsahay19.medium.com/)
